@@ -1,4 +1,3 @@
-# CeleScope
 CeleScope是处理新格元单细胞文库数据的生物信息分析流程。   
 目前可以分析：
 - Single Cell RNA-Seq
