@@ -17,7 +17,7 @@ git clone https://github.com/zhouyiqi91/CeleScope.git
 cd CeleScope
 source setup.sh
 ```
-conda安装时间载根据您的网络和机器配置而定，可能需要1-2个小时。
+conda安装时间载根据您的网络和机器配置而定，可能需要20分钟-2小时。
 
 ## 参考基因组
 人和小鼠的基因组的下载和建立index的代码如下；其他物种的参考基因组安装类似。
