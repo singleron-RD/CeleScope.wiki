@@ -46,14 +46,3 @@ sh ./shell/S20071508_D_TS.sh
 ```
 celescope rna STAR --fq .//S20071508_D_TS/02.cutadapt/S20071508_D_TS_clean_2.fq.gz --sample S20071508_D_TS --genomeDir /SGRNJ/Public/Database/genome/homo_sapiens/ensembl_92 --thread 6 --outdir .//S20071508_D_TS/03.STAR --assay rna
 ```
-```
-
-- 在根目录下运行./shell/{sample}.sh 文件  
-示例：
-```
-sh ./shell/S20071508_D_TS.sh
-```
-可以只运行其中的某些步骤，例如只运行STAR比对这一步：   
-```
-celescope rna STAR --fq .//S20071508_D_TS/02.cutadapt/S20071508_D_TS_clean_2.fq.gz --sample S20071508_D_TS --genomeDir /SGRNJ/Public/Database/genome/homo_sapiens/ensembl_92 --thread 6 --outdir .//S20071508_D_TS/03.STAR --assay rna
-```
