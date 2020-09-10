@@ -11,18 +11,11 @@ CeleScope是处理新格元单细胞文库数据的生物信息分析流程。
 - conda
 
 ## 安装
-最新发布版本：  
-```
-conda create -n celescope -c zhouyiqi celescope
-```
-开发版本
+
 ```
 git clone https://github.com/zhouyiqi91/CeleScope.git
 cd CeleScope
-# 没有安装发布版本
 source setup.sh
-# 已经安装了发布版本
-python setup.py install
 ```
 conda安装时间载根据您的网络和机器配置而定，可能需要1-2个小时。
 
