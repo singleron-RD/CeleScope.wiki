@@ -90,6 +90,10 @@ celescope rna run\
 `--sample` Required. sample name  
 `--thread` Required. number of threads  
 **注意**： 2020年8月之前的试剂盒chemistry为scopeV2.0.1， 之后的试剂盒chemistry为scopeV2.1.1。 如果不能够确定chemistry， 请询问对接的技术人员。
+**注意**： thread的推荐设置为8, 最大不要超过20。当遇到如下报错时，请减小thread:
+```
+FATAL ERROR, exiting EXITING because of FATAL ERROR: number of bytes expected from the BAM bin does not agree with the actual size on disk
+```
 
 ### Single Cell VDJ
 
