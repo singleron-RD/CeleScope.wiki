@@ -1,10 +1,6 @@
 Welcome to the CeleScope wiki!
 
 - [快速开始](https://github.com/zhouyiqi91/CeleScope/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
-  - mRNA
-  - VDJ
-  - tag
-  - fusion
 
 - [多样本运行与分步运行](https://github.com/zhouyiqi91/CeleScope/wiki/%E5%A4%9A%E6%A0%B7%E6%9C%AC%E8%BF%90%E8%A1%8C%E4%B8%8E%E5%88%86%E6%AD%A5%E8%BF%90%E8%A1%8C)
 
