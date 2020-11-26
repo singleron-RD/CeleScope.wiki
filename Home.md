@@ -6,4 +6,6 @@ Welcome to the CeleScope wiki!
 
 - [细胞类型注释](https://github.com/zhouyiqi91/CeleScope/wiki/%E7%BB%86%E8%83%9E%E7%B1%BB%E5%9E%8B%E6%B3%A8%E9%87%8A)
 
-- [输出文件说明](https://github.com/zhouyiqi91/CeleScope/wiki/%E8%BE%93%E5%87%BA%E6%96%87%E4%BB%B6%E8%AF%B4%E6%98%8E)
+- 输出文件说明
+    - [scRNAseq 输出文件](https://github.com/zhouyiqi91/CeleScope/wiki/scRNAseq-%E8%BE%93%E5%87%BA%E6%96%87%E4%BB%B6)
+    - [scVDJ 输出文件](https://github.com/zhouyiqi91/CeleScope/wiki/scVDJ-%E8%BE%93%E5%87%BA%E6%96%87%E4%BB%B6)
