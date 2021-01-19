@@ -14,7 +14,7 @@
 
 `--fq` Barcode步骤生成的R2 reads文件路径。
 
-`--umi_consensus` 加入这一参数时，会将相同UMI的reads合并为一条reads。合并方式参见 `celescope.tools.Fastq.dumb_consensus`。
+`--umi_consensus` 加入这一参数时，会将相同(barcode,UMI)的reads合并为一条reads。合并方式参见 `celescope.tools.Fastq.dumb_consensus`。
 
 #### cutadapt软件参数：
 
