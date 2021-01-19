@@ -1,4 +1,3 @@
-# Barcode
 
 R1 reads包含cell barcode和UMI， R2 reads包含基因信息。celescope中R1 reads的结构用字母+数字表示，例如C8L16C8L16C8L1U12T18，其中   
     `C` cell barcode  
