@@ -1,4 +1,4 @@
-CeleScope调用[FeatureCounts](http://bioinf.wehi.edu.au/featureCounts/)将比对到基因组上的数据定位到基因上。 
+CeleScope调用[featureCounts](http://bioinf.wehi.edu.au/featureCounts/)将比对到基因组上的数据定位到基因上。 
 
 ## 输入参数
     
