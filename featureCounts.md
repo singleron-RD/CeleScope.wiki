@@ -1,6 +1,6 @@
 CeleScope调用[FeatureCounts](http://bioinf.wehi.edu.au/featureCounts/)将比对到基因组上的数据定位到基因上。 
 
-### 输入参数
+## 输入参数
     
 `--outdir` 输出文件路径，必需参数。  
 
