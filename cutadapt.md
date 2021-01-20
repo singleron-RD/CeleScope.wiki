@@ -1,8 +1,8 @@
-利用cutadapt软件去除R2 reads中的接头序列。默认的接头序列包括：
+CeleScope调用cutadapt软件去除R2 reads中的接头序列。默认的接头序列包括：
 - polyT=A{18}，即18个A碱基。如果Read 2中测到了poly A（T)序列，说明插入片段过短，导致测穿。
 - p5=AGATCGGAAGAGCACACGTCTGAACTCCAGTCA， illumina p5 adapter。
 
-### 输入参数
+## 输入参数
     
 `--outdir` 输出文件路径，必需参数。  
 
@@ -14,9 +14,9 @@
 
 `--fq` Barcode步骤生成的R2 reads文件路径。
 
-`--umi_consensus` 加入这一参数时，会将相同(barcode,UMI)的reads合并为一条reads。合并方式参见 `celescope.tools.Fastq.dumb_consensus`。
+`--umi_consensus` 加入这一参数时，会将相同UMI的reads合并为一条reads。合并方式参见 `celescope.tools.Fastq.dumb_consensus`。
 
-#### cutadapt软件参数：
+### cutadapt软件参数：
 
 `--insert` 默认值为150。
 > To shorten each read down to a certain length, use the --length option or the short version -l.
@@ -37,7 +37,7 @@ This works like regular quality trimming (where one would use -q 20 instead), ex
 > Since Cutadapt allows partial matches between the read and the adapter sequence, short matches can occur by chance, leading to erroneously trimmed bases. For example, roughly 25% of all reads end with a base that is identical to the first base of the adapter. To reduce the number of falsely trimmed bases, the alignment algorithm requires that, by default, at least three bases match between adapter and read. This minimum overlap length can be changed globally (for all adapters) with the parameter --overlap (or its short version -O).
 
 
-### 输出结果
+## 输出结果
 
 输出结果在02.cutadapt中，共有3个输出文件
 
@@ -47,7 +47,7 @@ This works like regular quality trimming (where one would use -q 20 instead), ex
 
 `stat.txt` 指标信息，详见报告解读。
 
-### 报告解读
+## 报告解读
 
 - Reads with Adapters : reads with sequencing adapters or reads two with poly A(read-through adpaters).
 
