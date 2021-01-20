@@ -1,6 +1,6 @@
-celescope使用STAR软件将R2 reads与参考基因组进行比对。
+CeleScope调用[STAR](https://github.com/alexdobin/STAR)软件将R2 reads与参考基因组进行比对。
 
-### 输入参数
+## 输入参数
     
 `--outdir` 输出文件路径，必需参数。  
 
@@ -12,7 +12,7 @@ celescope使用STAR软件将R2 reads与参考基因组进行比对。
 
 `--genomeDir` 基因组目录路径，需要包含fasta, gtf, refFlat文件。
 
-#### STAR参数
+### STAR软件参数:
 
 `--out_unmapped` 输出未比对上基因组的R2 reads。
 > --outReadsUnmapped Fastx will output unmapped and partially mapped (i.e. mapped only one
@@ -67,3 +67,4 @@ divided by the total number of mapped bases.
 - Base Pairs Mapped to Intronic Regions : bases in primary alignments that align to an intronic base for some gene, and not a coding or UTR base.
 
 - Base Pairs Mapped to Intergenic Regions : bases in primary alignments that do not align to any gene.
+
