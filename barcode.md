@@ -32,7 +32,7 @@ barcode和UMI区域测序质量低的reads，参见`--lowQual`和`--lowNum`。
 `--fq2` read2 fastq文件，必需参数。 
 
 `chemistry` 如果是Singleron GEXSCOPE文库，使用默认值auto，自动检测R1 reads使用的chemistry。  
-如果是其他文库类型，则将chemistry设置为customized，同时需要填写pattern，whitelst，linker三个参数。 
+如果是其他文库类型，则将chemistry设置为customized，同时需要填写pattern，whitelist，linker三个参数。 
 
 `--pattern` R1 reads的结构，例如C8L16C8L16C8L1U12T18。  
 
