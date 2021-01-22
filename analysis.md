@@ -10,7 +10,7 @@ CeleScope调用[Seurat v2](https://satijalab.org/seurat/v2.4/pbmc3k_tutorial.htm
 
 `--matrix_file` count生成的`{sample}_matrix.tsv.gz`，必需参数。
 
-`--save_rds` 加入这一参数，将保存分析过程中的rds文件。
+`--save_rds` 加入这一参数，将Seurat对象保存为rds文件。
 
 `--type_marker_tsv` 参见[细胞类型注释](https://github.com/singleron-RD/CeleScope/wiki/%E7%BB%86%E8%83%9E%E7%B1%BB%E5%9E%8B%E6%B3%A8%E9%87%8A)。
 
