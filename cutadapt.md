@@ -10,9 +10,9 @@ CeleScope调用cutadapt软件去除R2 reads中的接头序列。默认的接头�
 
 `--assay` 分析方法，必需参数。 
 
-`--thread` 运行线程数，默认为2。
+`--fq` Barcode步骤生成的R2 reads文件路径，必需参数。
 
-`--fq` Barcode步骤生成的R2 reads文件路径。
+`--thread` 运行线程数，默认为2。
 
 `--umi_consensus` 加入这一参数时，会将相同UMI的reads合并为一条reads。合并方式参见 `celescope.tools.Fastq.dumb_consensus`。
 
