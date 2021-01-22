@@ -8,9 +8,11 @@ CeleScope调用[STAR](https://github.com/alexdobin/STAR)软件将R2 reads与参�
 
 `--assay` 分析方法，必需参数。 
 
-`--thread` 运行线程数，默认值为1。
+`--fq` cutadapt步骤生成的R2 reads文件路径，必需参数。
 
-`--genomeDir` 基因组目录路径，需要包含fasta, gtf, refFlat文件。
+`--genomeDir` 基因组目录路径，需要包含fasta, gtf, refFlat文件,必需参数。
+
+`--thread` 运行线程数，默认值为1。
 
 ### STAR软件参数:
 
@@ -67,4 +69,3 @@ divided by the total number of mapped bases.
 - Base Pairs Mapped to Intronic Regions : bases in primary alignments that align to an intronic base for some gene, and not a coding or UTR base.
 
 - Base Pairs Mapped to Intergenic Regions : bases in primary alignments that do not align to any gene.
-
