@@ -1,4 +1,4 @@
-CeleScope调用[featureCounts](http://bioinf.wehi.edu.au/featureCounts/)将比对到基因组上的数据定位到基因上。 
+CeleScope调用[FeatureCounts](http://bioinf.wehi.edu.au/featureCounts/)将比对到基因组上的数据定位到基因上。 
 
 ## 输入参数
     
@@ -8,11 +8,12 @@ CeleScope调用[featureCounts](http://bioinf.wehi.edu.au/featureCounts/)将比�
 
 `--assay` 分析方法，必需参数。 
 
+`--genomeDir` 基因组目录路径，需要包含fasta, gtf, refFlat文件, 必需参数。
+
 `--thread` 运行线程数，默认值为1。
 
 `--input` bam文件路径。
 
-`--genomeDir` 基因组目录路径，需要包含fasta, gtf, refFlat文件。
 
 ## 输出结果
 
@@ -24,7 +25,11 @@ CeleScope调用[featureCounts](http://bioinf.wehi.edu.au/featureCounts/)将比�
 `{sample}_summary`
 > Stat info for the overall summrization results, including number of successfully assigned reads and number of reads that failed to be assigned due to various reasons (these reasons are included in the stat info).
 
-`{sample}_Aligned.sortedByCoord.out.bam.featureCounts.bam` featureCounts的输出bam, sort by coordinates。
+`{sample}_Aligned.sortedByCoord.out.bam.featureCounts.bam` featureCounts的输出bam, sort by coordinates；Software Version>=1.1.8的bam包含以下tag:  
+`CB` cell barcode  
+`UB` UMI  
+`GN` gene name  
+`GX` gene id  
 
 `{sample}_name_sorted.bam` featureCounts的输出bam, sort by read name。
 
