@@ -21,7 +21,7 @@ mapping_vdj 调用mixcr进行VDJ mapping。
 ## 输出结果
 输出结果在03.mapping_vdj目录中。
 
-`{sample}_consensus.fasta` fastqc对R1 reads进行质量评估的结果。
+`{sample}_consensus.fasta` UMI consensus后的fasta文件。
 
 `{sample}_UMI_count_unfiltered.tsv` 每个(barcode, chain, VJ_pair)组合的UMI读数。
 
