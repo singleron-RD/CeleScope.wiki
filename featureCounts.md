@@ -10,7 +10,7 @@ CeleScope调用[FeatureCounts](http://bioinf.wehi.edu.au/featureCounts/)将比�
 
 `--genomeDir` 基因组目录路径，需要包含fasta, gtf, refFlat文件, 必需参数。
 
-`--gtf_type` 默认为"exon";单核转录组改为"gene"。
+`--gtf_type` 默认为"exon"; 单核转录组改为"gene"。
 
 `--thread` 运行线程数，默认值为1。
 
