@@ -1,6 +1,6 @@
 Welcome to the CeleScope wiki!
 
-- [快速开始](Home.md/../快速开始.md)
+- [快速开始](Home/../快速开始)
 
 - [多样本运行与分步运行](https://github.com/zhouyiqi91/CeleScope/wiki/%E5%A4%9A%E6%A0%B7%E6%9C%AC%E8%BF%90%E8%A1%8C%E4%B8%8E%E5%88%86%E6%AD%A5%E8%BF%90%E8%A1%8C)
 
