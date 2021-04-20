@@ -2,12 +2,12 @@ Welcome to the CeleScope wiki!
 
 - [快速开始](Home/../快速开始)
 
-- [多样本运行与分步运行](https://github.com/zhouyiqi91/CeleScope/wiki/%E5%A4%9A%E6%A0%B7%E6%9C%AC%E8%BF%90%E8%A1%8C%E4%B8%8E%E5%88%86%E6%AD%A5%E8%BF%90%E8%A1%8C)
+- [多样本运行与分步运行](Home/../多样本运行与分步运行)
 
-- [细胞类型注释](https://github.com/zhouyiqi91/CeleScope/wiki/%E7%BB%86%E8%83%9E%E7%B1%BB%E5%9E%8B%E6%B3%A8%E9%87%8A)
+- [细胞类型注释](Home/../细胞类型注释)
 
 - 主要输出文件说明
-    - [Single cell RNA Seq 输出文件](https://github.com/singleron-RD/CeleScope/wiki/Single-cell-RNA-Seq-%E8%BE%93%E5%87%BA%E6%96%87%E4%BB%B6)
+    - [Single cell RNA Seq 输出文件](Home/../Single-cell-RNA-Seq-输出文件)
     - [Single cell VDJ 输出文件](https://github.com/zhouyiqi91/CeleScope/wiki/Single-cell-VDJ-%E8%BE%93%E5%87%BA%E6%96%87%E4%BB%B6)
 
 - Single cell RNA-Seq
