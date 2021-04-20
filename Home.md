@@ -8,18 +8,19 @@ Welcome to the CeleScope wiki!
 
 - 主要输出文件说明
     - [Single cell RNA Seq 输出文件](Home/../Single-cell-RNA-Seq-输出文件)
-    - [Single cell VDJ 输出文件](https://github.com/zhouyiqi91/CeleScope/wiki/Single-cell-VDJ-%E8%BE%93%E5%87%BA%E6%96%87%E4%BB%B6)
+    - [Single cell VDJ 输出文件](Home/../Single-cell-VDJ-输出文件)
 
 - Single cell RNA-Seq
-    - [barcode](https://github.com/singleron-RD/CeleScope/wiki/barcode)
-    - [cutadapt](https://github.com/singleron-RD/CeleScope/wiki/cutadapt)
-    - [STAR](https://github.com/singleron-RD/CeleScope/wiki/STAR)
-    - [featureCounts](https://github.com/singleron-RD/CeleScope/wiki/featureCounts)
-    - [count](https://github.com/singleron-RD/CeleScope/wiki/count)
-    - [analysis](https://github.com/singleron-RD/CeleScope/wiki/analysis)
+    - [barcode](Home/../barcode)
+    - [cutadapt](Home/../cutadapt)
+    - [STAR](Home/../STAR)
+    - [featureCounts](Home/../featureCounts)
+    - [count](Home/../count)
+    - [analysis](Home/../analysis)
 
 - Single cell VDJ
-    - [barcode](https://github.com/singleron-RD/CeleScope/wiki/barcode)
-    - [cutadapt](https://github.com/singleron-RD/CeleScope/wiki/cutadapt)
-    - [mapping_vdj](https://github.com/singleron-RD/CeleScope/wiki/mapping_vdj)
-    - [count_vdj](https://github.com/singleron-RD/CeleScope/wiki/count_vdj)
+    - [barcode](Home/../barcode)
+    - [cutadapt](Home/../cutadapt)
+    - [mapping_vdj](Home/../mapping_vdj)
+    - [count_vdj](Home/../count_vdj)
+
