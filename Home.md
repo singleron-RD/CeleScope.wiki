@@ -11,6 +11,7 @@ Welcome to the CeleScope wiki!
 - Single cell VDJ
     - [barcode](../blob/master/docs/barcode.md)
     - [cutadapt](../blob/master/docs/cutadapt.md)
+    - [consensus](../blob/master/docs/consensus.md)
     - [mapping_vdj](../blob/master/docs/mapping_vdj.md)
     - [count_vdj](../blob/master/docs/count_vdj.md)
 
