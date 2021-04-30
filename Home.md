@@ -1,6 +1,5 @@
 Welcome to the CeleScope wiki!
 
-- [quick_start](../blob/master/docs/quick_start.md)
 - Single cell RNA-Seq
     - [barcode](../blob/master/docs/barcode.md)
     - [cutadapt](../blob/master/docs/cutadapt.md)
@@ -8,10 +7,15 @@ Welcome to the CeleScope wiki!
     - [featureCounts](../blob/master/docs/featureCounts.md)
     - [count](../blob/master/docs/count.md)
     - [analysis](../blob/master/docs/analysis.md)
+
 - Single cell VDJ
     - [barcode](../blob/master/docs/barcode.md)
     - [cutadapt](../blob/master/docs/cutadapt.md)
     - [mapping_vdj](../blob/master/docs/mapping_vdj.md)
     - [count_vdj](../blob/master/docs/count_vdj.md)
-- [Multi-sample](../blob/master/docs/Multi-sample.md)
 
+- [Multi-sample](../blob/master/docs/Multi-samples.md)
+
+- Release Note
+    - [v1.1.8](../blob/master/docs/v1.1.8.md)
+    - [v1.1.9](../blob/master/docs/v1.1.9.md)
