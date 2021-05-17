@@ -15,6 +15,6 @@ Welcome to the CeleScope wiki!
     - [mapping_vdj](../blob/master/docs/mapping_vdj.md)
     - [count_vdj](../blob/master/docs/count_vdj.md)
 
-- [Multi-samples](../blob/master/docs/Multi-samples.md)
+- [Multi-samples](../blob/dev/docs/Multi-samples.md)
 
 - [Change log](../blob/master/docs/CHANGELOG.md)
