@@ -17,6 +17,4 @@ Welcome to the CeleScope wiki!
 
 - [Multi-samples](../blob/master/docs/Multi-samples.md)
 
-- Release Notes
-    - [v1.1.8](../blob/master/docs/v1.1.8.md)
-    - [v1.1.9](../blob/master/docs/v1.1.9.md)
+- [Change log](../blob/master/docs/CHANGELOG.md)
